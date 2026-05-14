@@ -1,12 +1,12 @@
 # Rafał Sroka · Senior iOS Engineer
 
-**Swift, SwiftUI, UIKit · Zürich, Switzerland**
+**Swift, SwiftUI, Flutter · Switzerland**
 
 16 years on iOS, currently building the [SRF News, Meteo, and Sport](https://rafalsroka.com/projects/srf) apps — Switzerland's national public broadcaster, 1M+ daily users.
 
 Previously: [eCarUp](https://rafalsroka.com/projects/ecarup) (EV charging, Xamarin→Swift rewrite), [AMBOSS](https://rafalsroka.com/projects/amboss) (medical ed-tech, Python backend), [Sixt myDriver](https://rafalsroka.com/projects/mydriver) (iOS team lead).
 
-Open source: 34 merged PRs to [Lichess Mobile](https://rafalsroka.com/projects/lichess) — built native iOS widgets for the world's largest free chess platform.
+Open source: 30+ merged PRs to [Lichess Mobile](https://rafalsroka.com/projects/lichess) — built native iOS widgets for the world's largest free chess platform (daily puzzle, blogs, broadcasts).
 
 ---
 
